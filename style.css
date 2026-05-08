@@ -1,0 +1,92 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#050816;
+    color:white;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+}
+
+.content{
+    max-width:700px;
+}
+
+h1{
+    font-size:90px;
+    margin-bottom:20px;
+    letter-spacing:4px;
+    color:#ffffff;
+}
+
+.subtitle{
+    font-size:28px;
+    margin-bottom:25px;
+    color:#00d9ff;
+}
+
+.description{
+    font-size:18px;
+    line-height:1.8;
+    color:#d0d0d0;
+    margin-bottom:40px;
+}
+
+.waitlist-form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.waitlist-form input{
+    padding:18px;
+    border:none;
+    border-radius:12px;
+    background:#10182b;
+    color:white;
+    font-size:16px;
+}
+
+.waitlist-form button{
+    padding:18px;
+    border:none;
+    border-radius:12px;
+    background:#00d9ff;
+    color:#000;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.waitlist-form button:hover{
+    background:white;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:55px;
+    }
+
+    .subtitle{
+        font-size:22px;
+    }
+
+}
